@@ -13,6 +13,6 @@
 		+ All intra-app asynchronous notifications are delivered until explicitly ignored.
 			+ No longer only sending the first notification.
 	+ __Improved: Other things__
-		+ Began minor refactoring needed to re-enable loading calendar within a browser.
+		+ Began minor refactoring needed to re-enable [loading calendar within a browser](http://mike.iskitz.com/projects/apps/calendar.webOS.3.0.5/).
 			+ Primarily doing this for better calendar debugging via desktop browsers.
 			+ Currently loads all resources but shows a blank view when viewed in the webOS browser; more work to be done.
